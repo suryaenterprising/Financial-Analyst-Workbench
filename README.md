@@ -143,7 +143,7 @@ This project demonstrates the ability to analyze statements, build valuation log
 
 ## 👤 Author
 
-**Tushar Singh**  
+**Bhukya Suresh**  
 Financial Analyst Aspirant | Finance + Data Analytics + AI  
-GitHub: [Tusharsingh23Up](https://github.com/Tusharsingh23Up)
+GitHub: [suryaenterprising](https://github.com/suryaenterprising)
 
